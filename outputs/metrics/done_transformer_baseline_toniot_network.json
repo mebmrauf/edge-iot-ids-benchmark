@@ -1,7 +1,7 @@
 {
   "tag": "transformer_baseline",
   "domain": "toniot_network",
-  "completed_local": "2026-10-08T18:02:43",
+  "completed_local": "2026-10-17T19:43:31",
   "global_rounds": 100,
   "seed": 42
 }

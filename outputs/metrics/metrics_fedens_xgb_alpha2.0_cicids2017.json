@@ -15,7 +15,7 @@
     "F1 (Weighted)": 0.9978172532863696,
     "FPR (Macro)": 0.0009300344986824804,
     "FPR (Weighted)": 0.0043102414907773634,
-    "Inference (s)": 5.63482403755188
+    "Inference (s)": 6.581667900085449
   },
   "test_accuracy": 0.9978,
   "test_precision_macro": 0.937580374788988,
@@ -56,11 +56,11 @@
     ]
   },
   "train_time": 592.7635650634766,
-  "test_time": 5.63482403755188,
+  "test_time": 6.581667900085449,
   "emissions_kg": 0.0007801885825745627,
   "energy_kwh": 0.0011284005932427495,
   "energy_kwh_above_idle": 0.0,
-  "idle_kwh_per_hour": 0.006888482209212667,
+  "idle_kwh_per_hour": 0.011162533966376948,
   "snn_sops": 0.0,
   "hidden_spike_rate": 0.0,
   "flops_eff": 0.0,
@@ -69,7 +69,7 @@
   "client_hyperparameter_tuning": "per-client GridSearchCV on local shard only (15/15 clients completed a local grid search; the rest fell back to library defaults on shards too small/degenerate for stratified CV)",
   "client_tuning_provenance": {
     "summary": "per-client GridSearchCV on local shard only (15/15 clients completed a local grid search; the rest fell back to library defaults on shards too small/degenerate for stratified CV)",
-    "record_source": "this run",
+    "record_source": "read back from xgb_client_info_fedens_xgb_alpha2.0_cicids2017.json",
     "client_tuning_enabled": true,
     "n_clients_locally_tuned": 15,
     "n_clients_in_record": 15

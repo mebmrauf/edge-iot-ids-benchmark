@@ -15,7 +15,7 @@
     "F1 (Weighted)": 0.9888751646040304,
     "FPR (Macro)": 0.0017440107467396198,
     "FPR (Weighted)": 0.0011145939807607184,
-    "Inference (s)": 0.08661007881164551
+    "Inference (s)": 0.07686090469360352
   },
   "test_accuracy": 0.9889065187535834,
   "test_precision_macro": 0.9718553148029176,
@@ -56,11 +56,11 @@
     ]
   },
   "train_time": 23.668129920959473,
-  "test_time": 0.08661007881164551,
+  "test_time": 0.07686090469360352,
   "emissions_kg": 0.00014345374981344079,
   "energy_kwh": 0.00020747970427638666,
-  "energy_kwh_above_idle": 0.00016219151208586908,
-  "idle_kwh_per_hour": 0.006888482209212667,
+  "energy_kwh_above_idle": 0.00013409184200879426,
+  "idle_kwh_per_hour": 0.011162533966376948,
   "snn_sops": 0.0,
   "hidden_spike_rate": 0.0,
   "flops_eff": 0.0,
@@ -69,7 +69,7 @@
   "client_hyperparameter_tuning": "per-client GridSearchCV on local shard only (15/15 clients completed a local grid search; the rest fell back to library defaults on shards too small/degenerate for stratified CV)",
   "client_tuning_provenance": {
     "summary": "per-client GridSearchCV on local shard only (15/15 clients completed a local grid search; the rest fell back to library defaults on shards too small/degenerate for stratified CV)",
-    "record_source": "this run",
+    "record_source": "read back from dt_client_info_fedens_dt_iid_edgeiiot.json",
     "client_tuning_enabled": true,
     "n_clients_locally_tuned": 15,
     "n_clients_in_record": 15

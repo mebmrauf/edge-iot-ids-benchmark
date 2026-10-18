@@ -1,7 +1,7 @@
 {
   "tag": "transformer_baseline",
   "domain": "cicids2017",
-  "completed_local": "2026-10-08T18:01:48",
+  "completed_local": "2026-10-17T19:42:27",
   "global_rounds": 100,
   "seed": 42
 }

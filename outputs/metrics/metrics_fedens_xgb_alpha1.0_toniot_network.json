@@ -15,7 +15,7 @@
     "F1 (Weighted)": 0.9986102463311187,
     "FPR (Macro)": 0.0002110727298155392,
     "FPR (Weighted)": 0.00030195214864937696,
-    "Inference (s)": 5.623244047164917
+    "Inference (s)": 6.471524000167847
   },
   "test_accuracy": 0.9986133703101251,
   "test_precision_macro": 0.9918383013729025,
@@ -59,11 +59,11 @@
     ]
   },
   "train_time": 319.14739298820496,
-  "test_time": 5.623244047164917,
+  "test_time": 6.471524000167847,
   "emissions_kg": 0.0004221664863428295,
   "energy_kwh": 0.0006105868815260814,
   "energy_kwh_above_idle": 0.0,
-  "idle_kwh_per_hour": 0.006888482209212667,
+  "idle_kwh_per_hour": 0.011162533966376948,
   "snn_sops": 0.0,
   "hidden_spike_rate": 0.0,
   "flops_eff": 0.0,
@@ -72,7 +72,7 @@
   "client_hyperparameter_tuning": "per-client GridSearchCV on local shard only (14/15 clients completed a local grid search; the rest fell back to library defaults on shards too small/degenerate for stratified CV)",
   "client_tuning_provenance": {
     "summary": "per-client GridSearchCV on local shard only (14/15 clients completed a local grid search; the rest fell back to library defaults on shards too small/degenerate for stratified CV)",
-    "record_source": "this run",
+    "record_source": "read back from xgb_client_info_fedens_xgb_alpha1.0_toniot_network.json",
     "client_tuning_enabled": true,
     "n_clients_locally_tuned": 14,
     "n_clients_in_record": 15

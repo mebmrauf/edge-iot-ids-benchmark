@@ -1,7 +1,7 @@
 {
   "tag": "ann_baseline",
   "domain": "edgeiiot",
-  "completed_local": "2026-10-08T15:04:12",
+  "completed_local": "2026-10-17T19:20:27",
   "global_rounds": 100,
   "seed": 42
 }

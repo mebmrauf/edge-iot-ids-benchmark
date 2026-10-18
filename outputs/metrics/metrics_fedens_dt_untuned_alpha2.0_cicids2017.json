@@ -15,7 +15,7 @@
     "F1 (Weighted)": 0.9973361389764457,
     "FPR (Macro)": 0.001252041619038038,
     "FPR (Weighted)": 0.006084291333266264,
-    "Inference (s)": 0.07855582237243652
+    "Inference (s)": 0.07131004333496094
   },
   "test_accuracy": 0.99732,
   "test_precision_macro": 0.9370895160225862,
@@ -56,11 +56,11 @@
     ]
   },
   "train_time": 6.335369825363159,
-  "test_time": 0.07855582237243652,
+  "test_time": 0.07131004333496094,
   "emissions_kg": 9.983736380478075e-06,
   "energy_kwh": 1.443965511176142e-05,
-  "energy_kwh_above_idle": 2.317132242095619e-06,
-  "idle_kwh_per_hour": 0.006888482209212667,
+  "energy_kwh_above_idle": 0.0,
+  "idle_kwh_per_hour": 0.011162533966376948,
   "snn_sops": 0.0,
   "hidden_spike_rate": 0.0,
   "flops_eff": 0.0,

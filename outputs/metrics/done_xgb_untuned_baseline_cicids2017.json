@@ -1,7 +1,7 @@
 {
   "tag": "xgb_untuned_baseline",
   "domain": "cicids2017",
-  "completed_local": "2026-10-08T15:51:04",
+  "completed_local": "2026-10-17T19:34:23",
   "global_rounds": 100,
   "seed": 42,
   "tree_features": "raw"

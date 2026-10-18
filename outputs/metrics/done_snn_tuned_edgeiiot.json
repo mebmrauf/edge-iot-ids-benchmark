@@ -1,7 +1,7 @@
 {
   "tag": "snn_tuned",
   "domain": "edgeiiot",
-  "completed_local": "2026-10-08T17:57:50",
+  "completed_local": "2026-10-17T19:38:30",
   "global_rounds": 100,
   "seed": 42
 }
