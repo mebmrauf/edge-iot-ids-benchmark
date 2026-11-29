@@ -1,8 +1,0 @@
-{
-  "tag": "fedens_xgb_alpha2.0",
-  "domain": "toniot_network",
-  "completed_local": "2026-10-17T19:35:33",
-  "global_rounds": 100,
-  "seed": 42,
-  "tree_features": "raw"
-}

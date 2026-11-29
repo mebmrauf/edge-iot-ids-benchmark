@@ -4,26 +4,6 @@ Code, data splits, trained models and results for the paper of the same title (B
 
 The study compares Decision Tree and XGBoost models with an artificial neural network (ANN) and a spiking neural network (SNN) for IoT intrusion detection. Every model is trained centrally and with 15 simulated federated clients, under an IID split and under Dirichlet label skew (α = 2.0, 1.0 and 0.5), on four public datasets. All four datasets are mapped to one shared 8-class label set: Benign, DDoS, DoS, Reconnaissance, BruteForce, WebAttack, Malware and Spoofing.
 
-## Repository contents
-
-```
-.
-├── Models.ipynb                  # the full pipeline: preprocessing, training, evaluation, statistics, paper figures
-├── data/
-│   └── splits/<dataset>/seed42/  # processed splits used in the paper
-│       ├── train.parquet
-│       ├── val.parquet
-│       ├── test.parquet
-│       └── scaler.json           # feature scaler fitted on the training split (neural models only)
-└── outputs/
-    ├── checkpoints/              # trained models (.pth for ANN/SNN and other neural models, .pkl for trees)
-    ├── metrics/                  # per-run results: metrics, classification reports, confusion matrices, energy logs
-    ├── figures/                  # per-run plots: confusion matrices, training curves, client distributions
-    └── statistical_analysis/     # Friedman/Nemenyi and Wilcoxon results, macro-F1 matrices
-```
-
-`<dataset>` is one of `edgeiiot`, `cicids2017`, `ciciot2023` and `toniot_network`.
-
 ## Datasets
 
 The raw datasets are not included here; they are available from their original sources:

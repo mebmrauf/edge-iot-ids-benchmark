@@ -1,7 +1,0 @@
-Model,avg_rank
-XGB ens. (tuned),2.625
-XGB ens. (untuned),1.875
-DT ens. (tuned),2.625
-DT ens. (untuned),2.875
-ANN,5.0
-SNN,6.0

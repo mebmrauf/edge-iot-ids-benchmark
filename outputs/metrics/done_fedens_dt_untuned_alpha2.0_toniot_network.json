@@ -1,8 +1,0 @@
-{
-  "tag": "fedens_dt_untuned_alpha2.0",
-  "domain": "toniot_network",
-  "completed_local": "2026-10-17T19:37:23",
-  "global_rounds": 100,
-  "seed": 42,
-  "tree_features": "raw"
-}

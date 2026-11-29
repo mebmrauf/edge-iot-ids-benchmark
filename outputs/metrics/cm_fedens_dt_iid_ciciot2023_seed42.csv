@@ -1,9 +1,0 @@
-,Benign,DDoS,DoS,Reconnaissance,BruteForce,WebAttack,Malware,Spoofing
-Benign,3477,0,0,503,3,1,0,41
-DDoS,2,40515,3049,4,0,0,7,0
-DoS,0,6007,7542,2,0,0,4,2
-Reconnaissance,619,0,0,1836,8,10,0,40
-BruteForce,118,0,0,91,79,3,0,9
-WebAttack,89,0,0,156,2,37,0,16
-Malware,0,48,18,0,0,0,8986,5
-Spoofing,199,0,0,82,1,4,0,1385
